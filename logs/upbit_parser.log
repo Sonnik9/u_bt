@@ -1,0 +1,3 @@
+2026-04-19 21:39:15 | ERROR | upbit_parser | Upbit notice API HTTP 404 on page 1
+2026-04-19 21:39:15 | INFO | upbit_parser | Page 1: no listing notices found — stopping pagination
+2026-04-19 21:39:15 | INFO | upbit_parser | Upbit parser done — 0 unique listing events

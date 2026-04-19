@@ -1,0 +1,5 @@
+2026-04-19 21:39:14 | INFO | main | ╔══════════════════════════════════════════════╗
+2026-04-19 21:39:14 | INFO | main | ║  Upbit Listing → Phemex Delta Backtest       ║
+2026-04-19 21:39:14 | INFO | main | ╚══════════════════════════════════════════════╝
+2026-04-19 21:39:14 | INFO | main | Config: delta_minutes=15  min_delta=2.0%  rsi_tf=5m(14)  trend_ema=10/30
+2026-04-19 21:39:15 | WARNING | main | No results matched the configured criteria — exiting.
